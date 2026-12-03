@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://Sushiswap-Hub.github.io/sitemap.xml
